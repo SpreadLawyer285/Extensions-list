@@ -14,8 +14,8 @@ function Extension_card(props: Props) {
           <img src={props.ImageSrc} alt="" />
         </div>
         <div>
-          <h1 className="text-2xl font-bold mb-2">{props.Title}</h1>
-          <p className="text-gray-600">{props.Description}</p>
+          <h1 className="text-xl font-bold mb-2">{props.Title}</h1>
+          <p className="text-gray-600 text-sm">{props.Description}</p>
         </div>
       </div>
       <div className="w-full flex items-center justify-between">
